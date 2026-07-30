@@ -38,8 +38,45 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
+    "Basketball Team": {
+        "description": "Join the school basketball team for practices and games",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 6:00 PM",
+        "max_participants": 15,
+        "participants": ["alex@mergington.edu", "chris@mergington.edu"]
+    },
+    "Swimming Club": {
+        "description": "Swim laps and improve technique with team coaches",
+        "schedule": "Wednesdays, 3:00 PM - 4:30 PM",
+        "max_participants": 18,
+        "participants": ["maria@mergington.edu", "logan@mergington.edu"]
+    },
+    "Art Workshop": {
+        "description": "Explore painting, drawing, and mixed media art projects",
+        "schedule": "Mondays, 4:00 PM - 5:30 PM",
+        "max_participants": 14,
+        "participants": ["nina@mergington.edu", "jordan@mergington.edu"]
+    },
+    "Drama Club": {
+        "description": "Practice acting, stagecraft, and put on school performances",
+        "schedule": "Fridays, 4:00 PM - 6:00 PM",
+        "max_participants": 20,
+        "participants": ["sarah@mergington.edu", "david@mergington.edu"]
+    },
+    "Math Olympiad": {
+        "description": "Prepare for math competitions and solve challenging problems",
+        "schedule": "Wednesdays, 4:30 PM - 6:00 PM",
+        "max_participants": 16,
+        "participants": ["lisa@mergington.edu", "kevin@mergington.edu"]
+    },
+    "Science Fair": {
+        "description": "Develop experiments and projects for the annual science fair",
+        "schedule": "Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": ["maya@mergington.edu", "ethan@mergington.edu"]
     }
 }
+
 
 
 @app.get("/")
